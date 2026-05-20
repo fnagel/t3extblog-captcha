@@ -1,0 +1,32 @@
+plugin.tx_t3extblog {
+	view {
+		# Extend partials
+		partialRootPaths.25 = EXT:t3extblog_captcha/Resources/Private/Partials/
+	}
+
+	settings {
+		blogsystem {
+			comments {
+				spamCheck {
+					enable = 1
+
+					### Spam points by check, 0 = disabled
+					# Disable checkbox but enable captcha
+					isHumanCheckbox = 0
+					captcha = 10
+				}
+			}
+		}
+
+		blogSubscription {
+			spamCheck {
+				enable = 1
+
+				### Spam points by check, 0 = disabled
+				# Disable checkbox but enable captcha
+				isHumanCheckbox = 0
+				captcha = 7
+			}
+		}
+	}
+}

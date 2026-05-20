@@ -1,0 +1,4 @@
+name: felixnagel/t3extblog-captcha
+label: 'T3Extblog Captcha'
+dependencies:
+  - felixnagel/t3extblog

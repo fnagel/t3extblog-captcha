@@ -1,0 +1,18 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# Vendors
+node_modules
+bower_components
+vendor
+
+# Ignore generated documentation (TYPO3)
+*GENERATED*
+
+# Project specific
+composer.lock
+.Build/*
+!.Build/phpunit/*.xml
+!.Build/.gitkeep
+c3.php
