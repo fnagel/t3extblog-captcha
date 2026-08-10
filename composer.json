@@ -28,7 +28,11 @@
     },
     "extra": {
         "typo3/cms": {
-            "extension-key": "t3extblog_captcha"
+            "extension-key": "t3extblog_captcha",
+            "version": "0.0.1",
+            "Package": {
+                "providesPackages": {}
+            }
         }
     }
 }
